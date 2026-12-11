@@ -1,53 +1,28 @@
-## Hi, there! I'm Patricia Melo.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=1600&pause=300&color=8B7CF6&vCenter=true&width=520&height=50&lines=Hi,+there!;I'm+Patr%C3%ADcia+Melo." alt="Hi, there! I'm Patrícia Melo." />
 
-```javascript
-function dev(name, country, work, fuel) {
-    this.name = name;
-    this.country = country;
-    this.work = work;
-    this.fuel = fuel;
-}
+<img align="right" width="160" src="https://github.com/user-attachments/assets/23adcc48-f975-4028-bdf8-66c05bf0fc0a" alt="Gatinho digitando" />
 
-let patriciaMelo = new dev('Patricia Melo', 'Brazil', 'Front-end developer', 'water');
-console.log(patriciaMelo);
-```
-
-### About me:
-
-Front-end developer with a background in Civil Engineering. I’m currently studying Systems Analysis and Development at IFRN, focusing on web and software development with an emphasis on high performance and clean code. Also, I love cats ❤️
+Front-end developer at PNP (Plataforma Nilo Peçanha), I’m currently studying Systems Analysis and Development and have a background in Civil Engineering. 
+Love cloudy and rainy days, study for fun and lazy weekends. Also, I love cats ❤️
 
 
 ### Languages:
 
-- Portuguese (native);
-- English (intermediary/advanced);
-- Spanish (basic).
-
-
-### Skills:
-
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
+[![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+
+
+### Libraries and Frameworks
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
 
 ### Current focus:
-
-![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Django](https://img.shields.io/badge/django-%23092e20.svg?style=for-the-badge&logo=django&logoColor=white)
-[![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-
-
-### Future studies:
-
-[![Angular](https://img.shields.io/badge/Angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)](https://angular.io/)
-[![Vue.js](https://img.shields.io/badge/Vue.js-%234FC08D.svg?style=for-the-badge&logo=vuedotjs&logoColor=white)](https://vuejs.org/)
+![PHP](https://img.shields.io/badge/php-%2320232a.svg?style=for-the-badge&logo=php&logoColor=%2361DAFB)
 
 
 ### Tools:
