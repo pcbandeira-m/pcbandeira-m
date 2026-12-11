@@ -1,6 +1,6 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=1600&pause=300&color=8B7CF6&vCenter=true&width=520&height=50&lines=Hi,+there!;I'm+Patr%C3%ADcia+Melo." alt="Hi, there! I'm Patrícia Melo." />
 
-<img align="right" width="160" src="https://github.com/user-attachments/assets/23adcc48-f975-4028-bdf8-66c05bf0fc0a" alt="Gatinho digitando" />
+<img align="right" width="260" src="https://github.com/user-attachments/assets/e5db84fa-07eb-41f6-b7e8-59ba1078fd66" alt="Gatinho digitando" />
 
 Front-end developer at PNP (Plataforma Nilo Peçanha), I’m currently studying Systems Analysis and Development and have a background in Civil Engineering. 
 Love cloudy and rainy days, study for fun and lazy weekends. Also, I love cats ❤️
